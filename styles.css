@@ -1,0 +1,20 @@
+* {
+    box-sizing: border-box;
+}
+
+.title {
+    background-color: black;
+    color: white;
+    width: 250px;
+    padding: 10px;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.title-container {
+    text-align: center;
+}
+
+/* .title-img {
+   text-align: center;
+} */
